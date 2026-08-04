@@ -21,8 +21,7 @@ Farming is one of the major sectors that influences a country’s economic growt
   
 ## Contributors:
 
--[Macharla Yukthakshaya](https://www.linkedin.com/in/yukthakshaya-macharla-8a7926365?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-
+-[Edupuganti Mahalakshmi](https://www.linkedin.com/in/mahalakshmi-edupuganti-139b9a2b5?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 
 ## Home Page of our WebApplication
